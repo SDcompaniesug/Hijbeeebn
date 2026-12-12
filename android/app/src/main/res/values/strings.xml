@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Idol Dash</string>
+    <string name="title_activity_main">Idol Dash</string>
+    <string name="package_name">com.idoldash.lostsanctum</string>
+    <string name="custom_url_scheme">com.idoldash.lostsanctum</string>
+</resources>
